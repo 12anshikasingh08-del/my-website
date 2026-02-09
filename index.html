@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Pookie 💛</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  background: #f5efe6;
+  font-family: 'Patrick Hand', cursive;
+  color: #3b2f2f;
+  overflow-x: hidden;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 820px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #fffaf2;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* HEADINGS */
+h1 {
+  text-align: center;
+  font-size: 2.4rem;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+/* IMAGE */
+.image-box {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.image-box img {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* BUTTONS */
+.music-btn,
+.toggle-btn {
+  display: block;
+  margin: 15px auto;
+  padding: 12px 26px;
+  background: #c94f4f;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.music-btn:hover,
+.toggle-btn:hover {
+  transform: scale(1.05);
+}
+
+/* CONFESSION */
+.confession {
+  text-align: center;
+  font-size: 1.25rem;
+  line-height: 1.8;
+  margin: 35px 0;
+}
+
+.confession span {
+  color: #c94f4f;
+  font-weight: bold;
+}
+
+/* QUOTES */
+.quotes {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 35px 0;
+  color: #7a3e3e;
+}
+
+.quote {
+  margin: 12px 0;
+}
+
+/* GIFS */
+.gifs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.gifs img {
+  width: 150px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* POEM */
+.poem {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  white-space: pre-line;
+  background: #ffffff;
+  padding: 25px;
+  border-left: 4px solid #c94f4f;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+/* FOOTER SIGNATURE */
+.signature {
+  text-align: center;
+  margin-top: 45px;
+  font-size: 1.3rem;
+  color: #c94f4f;
+}
+
+/* HEARTS */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: #f28b8b;
+  font-size: 20px;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100vh) scale(1.5);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MUSIC -->
+<audio id="music">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+  <h1>Hey Pookie 💛</h1>
+  <div class="subtitle">For <strong>Mahim Singhai</strong></div>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵 Tap to play our song</button>
+
+  <div class="image-box">
+    <img src="your-image.jpg" alt="Us, but drawn like love">
+  </div>
+
+  <div class="confession">
+    I don’t remember the exact moment it changed,  
+    but somewhere between talking and understanding,  
+    you stopped being just a person in my life  
+    and became a feeling I carry everywhere.  
+    <br><br>
+    You are my <span>only one</span>,  
+    and no one can ever be you to me.
+  </div>
+
+  <div class="quotes">
+    <div class="quote">✨ “To my only one.”</div>
+    <div class="quote">✨ “I love you to the stars and back.”</div>
+    <div class="quote">✨ “You feel like home in a world that never stays still.”</div>
+  </div>
+
+  <div class="gifs">
+    <img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif">
+    <img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif">
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+  </div>
+
+  <div class="poem">
+Anjaan tha ek din  
+Ab apna lagne laga hai,  
+Vo khaas dost tha kal,  
+Aaj aur bhi khaas ho gaya hai.  
+Waqt uske saath behna seekh gaya,  
+Ghante jo bhari lagte the  
+Ab palon mein dhal jaate hain.  
+Uske paas rehna bas ek khwahish nahi,  
+Ab dil ki aadat ban chuka hai.  
+Ek ajnabi tha jo kal tak,  
+Aaj ghar sa mehsoos hota hai.
+  </div>
+
+  <div class="signature">
+    With all my love,<br>
+    Yours,<br>
+    <strong>Kaalu 🤍</strong>
+  </div>
+
+</div>
+
+<script>
+/* HEARTS ON LOAD */
+function sprinkleHearts() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 8000);
+}
+
+setInterval(sprinkleHearts, 300);
+
+/* MUSIC TOGGLE */
+function toggleMusic() {
+  const music = document.getElementById("music");
+  if (music.paused) {
+    music.play();
+  } else {
+    music.pause();
+  }
+}
+</script>
+
+</body>
+</html>
